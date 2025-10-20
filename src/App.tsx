@@ -8,7 +8,7 @@ import ExamsPending from "./pages/ExamsPending";
 import CreateExam from "./pages/CreateExam";
 import SubmissionReview from "./pages/Submission";
 import PrivateRoute from "./components/common/PrivateRoute";
-import NotFound from "./pages/NotFoud";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
